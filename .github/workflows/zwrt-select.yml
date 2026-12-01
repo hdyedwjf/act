@@ -10,7 +10,7 @@
 # See /LICENSE for more information.
 #
 
-name: build&upload-select-ponwrt
+name: build&upload-select-zwrt
 
 permissions:
   actions: write
