@@ -26,8 +26,8 @@ on:
         default: 'f7005mv3-zwrt.config'
         type: choice
         options:
-          - f7005mv3-zwrt
-          - g7615av4-zwrt
+          - f7005mv3-zwrt.config
+          - g7615av4-zwrt.config
 
 jobs:
   build:
